@@ -1,3 +1,22 @@
+## v1.3.0 (2023-07-19)
+
+### Fix
+
+- **constants**: Change from Enum to dataclass
+- **types**: Fixed return type of naming_convention
+- **get_mtgp_page**: Covered more response cases in which card could not be located
+- **sets**: Updated some set codes and promo code dictionary
+
+### Feat
+
+- **settings**: Added a setting to allow downloading full Scryfall scans instead of art crop
+
+## v1.2.0 (2023-03-31)
+
+### Feat
+
+- **Downloader**: Move from threads to multiprocessing, complete rewrite with rate limited requests
+
 ## v1.1.9 (2022-08-28)
 
 ### Fix
@@ -29,4 +48,4 @@
 
 ## Pre-1.1.7
 
-- **Pre-Commitizen** - See Github release history
+- **Pre-Commitizen** - See GitHub release history
